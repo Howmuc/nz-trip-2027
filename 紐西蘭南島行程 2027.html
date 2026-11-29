@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>紐西蘭南島行程 2027</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#1d2433;--muted:#6b7385;--accent:#1f6feb;--line:#e3e7ef;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1420;--card:#1a2130;--ink:#e8ecf4;--muted:#9aa4b8;--accent:#6aa6ff;--line:#2a3347;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1420;--card:#1a2130;--ink:#e8ecf4;--muted:#9aa4b8;--accent:#6aa6ff;--line:#2a3347;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"PingFang TC","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);padding-bottom:env(safe-area-inset-bottom,0px)}
+header{position:sticky;top:0;padding-top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);padding:12px 16px 10px;z-index:5}
+h1{font-size:18px;margin:0}
+.sub{font-size:13px;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:6px;margin-top:10px}
+nav button{flex:1;padding:8px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:10px;font-size:14px}
+nav button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+main{padding:12px;max-width:720px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+details.day summary{cursor:pointer;font-weight:600;list-style:none}
+details.day summary small{display:block;font-weight:400;color:var(--muted);margin-top:3px}
+.item,.row,.todo{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.row label{width:96px;flex:none;color:var(--muted);font-size:14px}
+input[type=text]{flex:1;min-width:0;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:15px}
+.todo input[type=checkbox]{width:20px;height:20px;flex:none}
+.todo.done span{text-decoration:line-through;color:var(--muted)}
+.todo span{flex:1;font-size:15px}
+button.x{border:none;background:none;color:var(--muted);font-size:20px;padding:4px 8px}
+button.add{margin-top:8px;padding:8px 12px;border-radius:10px;border:1px dashed var(--accent);background:none;color:var(--accent);font-size:14px}
+.muted{color:var(--muted);font-size:14px;line-height:1.6}
+h2{font-size:15px;margin:14px 4px 6px}
+.status{font-size:12px;color:var(--muted);margin-top:6px}
+.hide{display:none!important}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:6px 4px;border-top:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--muted);width:30%}
+.maprow{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+.maprow span{flex:1;min-width:120px}
+.maprow a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:8px;padding:4px 8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🧭 紐西蘭南島行程</h1>
+  <div class="sub">2027/2/21 – 3/8 ・ 4 人同行 ・ <span id="status">連線中…</span></div>
+  <div class="sub">路線與部分行程為暫定，點文字即可修改</div>
+  <nav>
+    <button data-tab="days" class="on">每日行程</button>
+    <button data-tab="info">住宿・交通</button>
+    <button data-tab="todo">待辦</button>
+    <button data-tab="pack">行李清單</button>
+  </nav>
+</header>
+
+<main>
+  <section id="tab-days">
+    <div class="card muted">候補景點：Pioneer Dr（路邊停車點）、Castle Hill、Mt John Observatory、White Horse Hill Campground。</div>
+    <div id="days"></div>
+  </section>
+
+  <section id="tab-info" class="hide">
+    <h2>✈️ 航班</h2>
+    <div class="card">
+      <table>
+        <tr><td>去程 2/21</td><td>15:30 TPE 桃園 T2 → 17:40 CAN 廣州 T2</td></tr>
+        <tr><td>去程 2/22</td><td>00:50 CAN → 17:20 CHC 基督城（廣州轉機 7 小時 10 分，行李直掛）</td></tr>
+        <tr><td>回程 3/7</td><td>22:30 CHC 基督城 → 05:10 CAN（3/8）</td></tr>
+        <tr><td>回程 3/8</td><td>12:15 CAN → 14:15 TPE（轉機 7 小時 5 分，行李直掛）</td></tr>
+      </table>
+    </div>
+    <h2>🏨 住宿（已確認）</h2>
+    <div class="card">
+      <table>
+        <tr><td>住宿</td><td>多布森山汽車旅館 Dobson Mountain Motel（2/23–2/25，2 晚）</td></tr>
+        <tr><td>地址</td><td>768 Fairlie-Tekapo Road, State Highway 8, Fairlie 7987</td></tr>
+        <tr><td>電話</td><td>+64 20 4122 4192</td></tr>
+        <tr><td>入住／退房</td><td>2/23 15:00–21:00 入住；2/25 10:00 前退房</td></tr>
+        <tr><td>訂單</td><td>Booking.com 確認碼 5958202049；PIN 8687</td></tr>
+      </table>
+    </div>
+    <h2>🚗 租車與其他（可編輯）</h2>
+    <div class="card" id="infoRows"></div>
+    <h2>🆘 緊急聯絡</h2>
+    <div class="card muted">紐西蘭緊急電話：111</div>
+  </section>
+
+  <section id="tab-todo" class="hide">
+    <div class="card">
+      <div id="todos"></div>
+      <div class="row" style="border:0;padding-top:4px">
+        <input type="text" id="newTodo" placeholder="新增待辦，例如：預約 Milford Sound">
+        <button class="add" id="addTodo" style="margin:0">新增</button>
+      </div>
+    </div>
+  </section>
+  <section id="tab-pack" class="hide">
+    <div class="card muted">打勾代表已準備好。所有人共用同一份清單，也可以自行新增項目。</div>
+    <div id="packBox"></div>
+    <div class="card">
+      <h2>➕ 自訂項目</h2>
+      <div id="customPack"></div>
+      <div class="row" style="border:0;padding-top:4px">
+        <input type="text" id="newPack" placeholder="例如：泳褲、老花眼鏡">
+        <button class="add" id="addPack" style="margin:0">新增</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+const DAYS = [
+  {id:"d0221", date:"2/21（日）", route:"台北 → 廣州", stay:"飛行中", items:["15:30 TPE 桃園 T2 起飛","17:40 抵達 CAN 廣州白雲 T2（轉機 7 小時 10 分）"]},
+  {id:"d0222", date:"2/22（一）", route:"廣州 → 基督城", stay:"住宿：基督城（待填）", items:["00:50 CAN 起飛","17:20 抵達 CHC 基督城，抵達後休息"]},
+  {id:"d0223", date:"2/23（二）", route:"基督城 → Fairlie（南島自駕開始）", stay:"住宿：多布森山汽車旅館（已訂）", items:["15:00–21:00 入住多布森山汽車旅館","暫定 Castle Hill（路線待調整）"]},
+  {id:"d0224", date:"2/24（三）", route:"Tekapo", stay:"住宿：多布森山汽車旅館（第 2 晚）", items:["好牧羊人教堂 Church of the Good Shepherd","Lake Tekapo 湖區","Mt John 天文台（視天候與預約）"]},
+  {id:"d0225", date:"2/25（四）", route:"Aoraki / Mt Cook", stay:"住宿：待填", items:["10:00 前退房","前往 Aoraki / Mt Cook，短停"]},
+  {id:"d0226", date:"2/26（五）", route:"Aoraki / Mt Cook", stay:"住宿：待填", items:["整天健行（視天候調整）"]},
+  {id:"d0227", date:"2/27（六）", route:"Wānaka", stay:"住宿：待填", items:["經 Lindis Pass 前往 Wānaka"]},
+  {id:"d0228", date:"2/28（日）", route:"Wānaka", stay:"住宿：待填", items:["Roys Peak（優先）","湖畔彈性行程"]},
+  {id:"d0301", date:"3/1（一）", route:"Queenstown", stay:"住宿：待填", items:["移動日","Skyline ＋ Luge（保留天氣彈性；套票需體驗日前 4 天購買）"]},
+  {id:"d0302", date:"3/2（二）", route:"Queenstown", stay:"住宿：待填", items:["Deer Park","Skyline ／ Luge（視天氣）"]},
+  {id:"d0303", date:"3/3（三）", route:"Te Anau", stay:"住宿：待填", items:["移動休息"]},
+  {id:"d0304", date:"3/4（四）", route:"Te Anau ／ Milford Sound", stay:"住宿：待填", items:["Milford Sound 一日往返（全日行程）","出發前查路況，Te Anau 加滿油"]},
+  {id:"d0305", date:"3/5（五）", route:"Queenstown", stay:"住宿：待填", items:["回 Queenstown，休息／機動日"]},
+  {id:"d0306", date:"3/6（六）", route:"Christchurch", stay:"住宿：基督城（待填）", items:["長途移動回基督城"]},
+  {id:"d0307", date:"3/7（日）", route:"基督城 → 廣州", stay:"飛行中", items:["22:30 CHC 基督城 起飛"]},
+  {id:"d0308", date:"3/8（一）", route:"廣州 → 台北", stay:"回程", items:["05:10 抵達 CAN 廣州白雲 T2","12:15 CAN 起飛","14:15 抵達 TPE 桃園 T2"]}
+];
+const PLACES = {
+  d0222:["Christchurch"],
+  d0223:["Castle Hill","Dobson Mountain Motel, Fairlie"],
+  d0224:["Lake Tekapo","Church of the Good Shepherd, Lake Tekapo","Mt John Observatory"],
+  d0225:["Aoraki Mount Cook Village"],
+  d0226:["Hooker Valley Track, Aoraki Mount Cook"],
+  d0227:["Lindis Pass","Wanaka"],
+  d0228:["Roys Peak, Wanaka"],
+  d0301:["Skyline Gondola, Queenstown","Queenstown Luge"],
+  d0302:["Deer Park Heights, Queenstown"],
+  d0303:["Te Anau"],
+  d0304:["Milford Sound"],
+  d0305:["Queenstown"],
+  d0306:["Christchurch"],
+  d0307:["Christchurch Airport"]
+};
+const gmap = p => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(p);
+const amap = p => "https://maps.apple.com/?q=" + encodeURIComponent(p);
+const INFO = [
+  {k:"car_pick", l:"取車地點／時間", v:"待填"},
+  {k:"car_drop", l:"還車地點／時間", v:"待填"},
+  {k:"car_co",   l:"租車公司", v:"待填"},
+  {k:"car_tel",  l:"租車電話", v:"待填"},
+  {k:"car_no",   l:"租車訂單號", v:"待填"},
+  {k:"tw_emg",   l:"台灣外交部緊急聯絡", v:"待填"},
+  {k:"contacts", l:"緊急聯絡人", v:"待填"}
+];
+
+const state = {days:{}, info:{}, todos:[], pack:{}};
+const PACK = [
+  ["證件與金錢", ["護照（效期 6 個月以上）","台灣駕照＋國際駕照（自駕必備）","信用卡與少量現金","機票、住宿、租車確認資料（離線存一份）","旅遊平安險／保險資料"]],
+  ["衣物", ["排汗衣褲 3–4 套","保暖中層（抓絨或羊毛）","內衣褲、襪子（登山襪）","睡衣、薄外套","泳衣（若想泡溫泉）"]],
+  ["防風防雨與保暖", ["防水外套或雨衣","防風保暖外套（羽絨）","毛帽、手套、圍巾","防曬帽、太陽眼鏡"]],
+  ["健行與戶外", ["健行鞋（已磨合過）","防曬乳（SPF50+）、護唇膏","水壺或保溫瓶","小背包（日間健行用）","頭燈或手電筒","急救包（OK繃、止痛藥、腸胃藥）","個人慣用藥與處方"]],
+  ["電子與電源", ["手機、相機、充電線","紐西蘭插頭轉接頭（Type I）","行動電源（請放手提行李）","平板或筆電（選用）"]],
+  ["紐西蘭特別注意", ["登山鞋、健行杖清潔乾淨（入境生物安全檢查）","不攜帶生鮮食品、種子、植物（需申報）","確認已申請 NZeTA 電子旅遊授權","自駕注意：駕照需附國際駕照（IDP）"]]
+];
+let db = null, pending = false, loadTimer = null, loaded = false;
+const $ = s => document.querySelector(s);
+const el = (t, p = {}, ...ch) => {
+  const n = document.createElement(t);
+  for (const [k, v] of Object.entries(p)) {
+    if (k === "on") for (const [e, f] of Object.entries(v)) n.addEventListener(e, f);
+    else if (k === "cls") n.className = v;
+    else if (k === "value") n.value = v;
+    else if (k === "checked") n.checked = v;
+    else n.setAttribute(k, v);
+  }
+  ch.flat().forEach(c => n.append(c ?? ""));
+  return n;
+};
+const setStatus = t => { $("#status").textContent = t; };
+const busy = () => document.activeElement && document.activeElement.tagName === "INPUT";
+function scheduleRender(){ if (busy()) { pending = true; return; } render(); }
+function render(){ pending = false; renderDays(); renderInfo(); renderTodos(); renderPack(); }
+function packRow(id, text, custom){
+  const done = !!state.pack[id]?.done;
+  return el("div", {cls:"todo" + (done ? " done" : "")},
+    el("input", {type:"checkbox", checked: done, on:{change: e => togglePack(id, text, custom, e.target.checked)}}),
+    el("span", {}, text),
+    custom ? el("button", {cls:"x", on:{click: () => deletePack(id)}}, "×") : "");
+}
+function renderPack(){
+  $("#packBox").replaceChildren(...PACK.map(([cat, list], ci) => el("div", {cls:"card"},
+    el("h2", {}, cat),
+    list.map((t, i) => packRow("p" + ci + "-" + i, t, false)))));
+  const customs = Object.entries(state.pack).filter(([, d]) => d.custom);
+  $("#customPack").replaceChildren(...(customs.length ? customs.map(([id, d]) => packRow(id, d.text, true)) : [el("div", {cls:"muted"}, "尚無自訂項目")]));
+}
+function togglePack(id, text, custom, done){
+  const cur = state.pack[id] || {};
+  state.pack[id] = {...cur, done, ...(custom ? {text, custom:true} : {})};
+  render();
+  if (ensureDb()) db.doc("pack/" + id).set(state.pack[id]).catch(() => setStatus("儲存失敗，請重試"));
+}
+function deletePack(id){
+  delete state.pack[id]; render();
+  if (ensureDb()) db.doc("pack/" + id).delete().catch(() => setStatus("刪除失敗，請重試"));
+}
+$("#addPack").addEventListener("click", () => {
+  const text = $("#newPack").value.trim(); if (!text) return;
+  $("#newPack").value = "";
+  const id = "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  state.pack[id] = {text, done:false, custom:true}; render();
+  if (ensureDb()) db.doc("pack/" + id).set(state.pack[id]).catch(() => setStatus("新增失敗，請重試"));
+});
+
+function renderDays(){
+  $("#days").replaceChildren(...DAYS.map(d => {
+    const cur = state.days[d.id] || {};
+    const items = cur.items ?? d.items;
+    const places = cur.places ?? PLACES[d.id] ?? [];
+    return el("details", {cls:"card day"},
+      el("summary", {}, `${d.date}　${d.route}`, el("small", {}, d.stay)),
+      items.map((txt, i) => el("div", {cls:"item"},
+        el("input", {type:"text", value:txt, on:{change: e => saveDay(d.id, items.map((x, j) => j === i ? e.target.value : x), places)}}),
+        el("button", {cls:"x", on:{click: () => saveDay(d.id, items.filter((_, j) => j !== i), places)}}, "×"))),
+      el("button", {cls:"add", on:{click: () => saveDay(d.id, [...items, ""], places)}}, "＋ 新增活動"),
+      el("div", {cls:"row"}, el("label", {}, "📍 地點"),
+        el("input", {type:"text", value: places.join("、"), placeholder:"用、分隔，例如 Castle Hill、Tekapo",
+          on:{change: e => saveDay(d.id, items, e.target.value.split(/[、,，]/).map(s => s.trim()).filter(Boolean))}})),
+      places.map(p => el("div", {cls:"maprow"},
+        el("span", {}, p),
+        el("a", {href: gmap(p), target:"_blank", rel:"noopener"}, "Google 地圖"),
+        el("a", {href: amap(p), target:"_blank", rel:"noopener"}, "Apple 地圖"))));
+  }));
+}
+function renderInfo(){
+  $("#infoRows").replaceChildren(...INFO.map(r => el("div", {cls:"row"},
+    el("label", {}, r.l),
+    el("input", {type:"text", value: state.info[r.k] ?? r.v, on:{change: e => saveInfo(r.k, e.target.value)}}))));
+}
+function renderTodos(){
+  $("#todos").replaceChildren(...(state.todos.length ? state.todos : []).map(t => el("div", {cls: "todo" + (t.done ? " done" : "")},
+    el("input", {type:"checkbox", checked: !!t.done, on:{change: e => writeTodo(t.id, {done: e.target.checked})}}),
+    el("span", {}, t.text),
+    el("button", {cls:"x", on:{click: () => deleteTodo(t.id)}}, "×"))));
+  if (!state.todos.length) $("#todos").append(el("div", {cls:"muted"}, "目前沒有待辦事項"));
+}
+
+function ensureDb(){
+  if (!db) { setStatus("唯讀檢視（需由有編輯權限的人修改）"); return false; }
+  return true;
+}
+function saveDay(id, items, places){
+  const cur = state.days[id] || {};
+  const base = DAYS.find(d => d.id === id);
+  const next = {
+    items: items ?? cur.items ?? base.items,
+    places: places ?? cur.places ?? PLACES[id] ?? []
+  };
+  state.days[id] = next;
+  render();
+  if (ensureDb()) db.doc("days/" + id).set(next).catch(() => setStatus("儲存失敗，請重試"));
+}
+function saveInfo(k, value){
+  state.info[k] = value;
+  if (ensureDb()) db.doc("info/" + k).set({value}).catch(() => setStatus("儲存失敗，請重試"));
+}
+function writeTodo(id, patch){
+  const t = state.todos.find(x => x.id === id); if (t) Object.assign(t, patch); render();
+  if (ensureDb()) db.doc("todo/" + id).update(patch).catch(() => setStatus("儲存失敗，請重試"));
+}
+function deleteTodo(id){
+  state.todos = state.todos.filter(x => x.id !== id); render();
+  if (ensureDb()) db.doc("todo/" + id).delete().catch(() => setStatus("刪除失敗，請重試"));
+}
+$("#addTodo").addEventListener("click", () => {
+  const text = $("#newTodo").value.trim(); if (!text) return;
+  $("#newTodo").value = "";
+  const id = "t" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  state.todos.push({id, text, done: false, createdAt: Date.now()}); render();
+  if (ensureDb()) db.doc("todo/" + id).set({text, done: false, createdAt: Date.now()}).catch(() => setStatus("新增失敗，請重試"));
+});
+
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === b));
+  ["days","info","todo","pack"].forEach(t => $("#tab-" + t).classList.toggle("hide", t !== b.dataset.tab));
+}));
+document.addEventListener("focusout", () => { if (pending) setTimeout(() => { if (!busy()) render(); }, 0); });
+
+function docsOf(snap){ return (snap.docs || []).map(d => ({id: d.id, data: typeof d.data === "function" ? d.data() : d.data})); }
+function markLoaded(){ loaded = true; clearTimeout(loadTimer); setStatus("已同步・多人可即時編輯"); }
+
+render();
+(async () => {
+  try {
+    if (!window.claude || !window.claude.use) throw new Error("no runtime");
+    db = await window.claude.use("db");
+  } catch (e) { db = null; }
+  if (!db) { render(); setStatus("唯讀檢視（未連線）"); return; }
+  loadTimer = setTimeout(() => { if (!loaded) setStatus("資料暫時無法連線，顯示的可能不是最新內容"); }, 10000);
+  db.collection("days").onSnapshot(snap => {
+    state.days = {}; docsOf(snap).forEach(d => state.days[d.id] = d.data); markLoaded(); scheduleRender();
+  }, () => setStatus("資料連線中斷"));
+  db.collection("info").onSnapshot(snap => {
+    state.info = {}; docsOf(snap).forEach(d => state.info[d.id] = d.data.value); scheduleRender();
+  }, () => {});
+  db.collection("pack").onSnapshot(snap => {
+    state.pack = {}; docsOf(snap).forEach(d => state.pack[d.id] = d.data); scheduleRender();
+  }, () => {});
+  db.collection("todo").orderBy("createdAt").onSnapshot(snap => {
+    state.todos = docsOf(snap).map(d => ({id: d.id, ...d.data})); scheduleRender();
+  }, () => {});
+})();
+</script>
+</body>
+</html>
